@@ -1,13 +1,12 @@
 ================================================================================
-PUSL3123 / COMP2000: AI and Machine Learning - Assessment 2
 Facial Expression Recognition (FER2013) & Real-Time Webcam Application
 ================================================================================
 
-1. SUBMISSION FOLDER CONTENTS
+1. FOLDER CONTENTS
 
 ---
 
-- PUSL3123_Assessment2_FER2013.ipynb : End-to-end Google Colab notebook covering
+- FER2013.ipynb : End-to-end Google Colab notebook covering
   Task 1 (Data Pipeline & Baseline) and
   Task 2 (Controlled Ablations & ConvNeXt-Tiny).
 - 03_webcam_demo.py : Task 3 real-time webcam emotion recognition
@@ -61,7 +60,7 @@ Platform & Camera Notes:
 
 ---
 
-1. Upload `PUSL3123_Assessment2_FER2013.ipynb` to Google Colab.
+1. Upload `FER2013.ipynb` to Google Colab.
 2. Enable GPU acceleration: Runtime -> Change runtime type -> T4 GPU.
 3. Upload the FER2013 dataset archive (`W2 Dataset-20261204.zip`) to the root
    of your Google Drive (`MyDrive`).
