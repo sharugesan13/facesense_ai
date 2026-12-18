@@ -1,0 +1,24 @@
+# Python / Conda / Virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+*.egg-info/
+
+# Node / Vite
+application/frontend/node_modules/
+application/frontend/dist/
+
+# Secrets & OS files
+.env
+*.env
+atlas-credentials.env
+.DS_Store
+.npm/
+
+# Large model checkpoints (upload to GitHub Releases instead)
+*.pt
+*.pth
+*.onnx
+*.safetensors
